@@ -1,4 +1,4 @@
-from stock import process_stock
+from main import process_stock
 
 l1=[
     ("p001", 150.00, 5),
